@@ -1,0 +1,51 @@
+### Reqeust State
+
+                         +---------------------+
+                         |  Request Pending    |
+                         |  (SR5)              |
+                         +---------------------+
+                            /                \
+                           /                  \
+                          /                    \
+                         /                      \
+                        v                        v
+             +-----------------+           +-----------------+           +----------------+
+             | Request         | <-------- | Request         |---------->| Request        |
+             | Cancelled (SR10)|           | Accepted (SR15) |           | Matched (SR30) |
+             +-----------------+           +-----------------+           +----------------+
+
+
+### Offer State
+
+                        +-----------------+
+                        | Offer           |
+                        | Pending (SO5)   |
+                        +-----------------+
+                           /            \
+                          /              \
+                         /                \
+                        v                  v
+            +-----------------+         +-----------------+              +----------------+
+            | Shopper         |         | Offer           |------------->| Offer          |
+            | Rejected (SO20) |         | Pulled (SO15)   |              | Matched (SO35) |
+            +-----------------+         +-----------------+              +----------------+
+
+### Match and Order Stage
+Matches are mutable , meaning a match might appear then disappear, because of shopper's decision. But sale agent can't. He can only pull.
+
+           +---------------+      +-------------+     +----------------+     +------------+
+           | Order Created | ---->| Order       |---->| Order          |---->| Order Done |
+           | Limbo (OS0)   |      | Paid (OS5)  |     | Shipped (OS10) |     |            |
+           +---------------+      +-------------+     +----------------+     +------------+
+
+
+
+
+
+
+
+
+
+
+
+
