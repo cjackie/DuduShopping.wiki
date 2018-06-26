@@ -89,7 +89,7 @@ example
     realm="testrealm@host.com",
     scope="costumer,saleAgent”
 
-### Scopes
+## Scopes
 Each API endpoint has a scope associated with it. An token is issue with one or more scopes to resource owner. An endpoint can be access only when the owner hold its scope. Endpoints with empty scope can be accessed by any valid tokens.
 
 
