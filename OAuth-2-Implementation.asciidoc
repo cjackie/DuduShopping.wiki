@@ -1,7 +1,7 @@
-## purpose
+## Purpose
     this document provides a guide/specification for Dudu system. Third party is not consider at this point. 
 
-## obtain token
+## Obtain Token
 - Client
   Any implementations of front-end (mobile, web. etc)
 
@@ -39,7 +39,7 @@ example token response
 - Refresh Token
   Refresh tokens are credentials used to obtain access tokens with same scope. Refresh Token has an implicit expiration time, for example double of expiresIn.
 
-## make request with token
+## Make Request With Token
 The clients use `Bear` authentication scheme.
 An example
 
@@ -47,7 +47,7 @@ An example
     Host: server.example.com
     Authorization: Bearer mF_9.B5f-4.1JqM
 
-## server response to request failures
+## Server Response to Request Failures
 When a request fails, the resource server responds using the appropriate HTTP status code:
 
 - `invalid_request`
@@ -89,7 +89,7 @@ example
     realm="testrealm@host.com",
     scope="costumer,saleAgent”
 
-### scopes
+### Scopes
 Each API endpoint has a scope associated with it. An token is issue with one or more scopes to resource owner. An endpoint can be access only when the owner hold its scope. Endpoints with empty scope can be accessed by any valid tokens.
 
 
