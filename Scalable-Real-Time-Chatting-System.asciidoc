@@ -23,12 +23,14 @@
                      |                    |                  |                                                                                                                                                                          
                      v                    v                  v                                                                                                                                                                             
               +------------------------------------------------------+                                                                                                                                                                                                                          
-              |                      Redis Server                    |                                                                                                                                                                   
-              |                                                      |                                                                                                                                                                   
+              |                   SQL Server                         |                                                                                                                                                                   
+              |                                                      |     
+              |           +------------------------------+           |                   
+              |           |     Redis Server/Cluster     |           |                                
+              |           |                              |           |                 
+              |           +------------------------------+           |                    
               +------------------------------------------------------+                                                                                                                                                                                                                          
-                                                                                                                                                                                                                                        
-We can add web servers to scale up. Redis server is used for communicate between web servers.
-Redis server and load balancer is our bottle neck.                                                                                                                                                                                                                                  
+                                                                                                                                                                                                                                                                                                                                                                                                                                                           
                                                                                                                                                                                                                                         
                                                                                                                                                                                                                                         
                                                                                                                                                                                                                                         
